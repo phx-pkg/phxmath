@@ -1,0 +1,7 @@
+{
+  "name": "phxmath",
+  "version": "1.0.0",
+  "description": "A comprehensive standard mathematics package for PHX.",
+  "main": "src/Math.php",
+  "dependencies": {}
+}
